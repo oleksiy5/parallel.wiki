@@ -52,7 +52,11 @@ Some commonly used methods from the Interlocked class include:
 
 **Interlocked class is specifically designed for simple atomic operations (int, long).** For more complex synchronization scenarios, you might need to use other synchronization mechanisms like `lock`s, `monitors`, or the newer `async` and `await` patterns depending on your requirements.
 
-...
+example: 
+
+_[6-Program_no_atomic.cs](https://raw.githubusercontent.com/oleksiy5/parallel/main/deadlock_and_sln-v2/6-Program_no_atomic.cs)_
+
+_[7-Program_ok_atomic.cs](https://raw.githubusercontent.com/oleksiy5/parallel/main/deadlock_and_sln-v2/7-Program_ok_atomic.cs)_
 
 ### [lock recognise mechanism]
 
