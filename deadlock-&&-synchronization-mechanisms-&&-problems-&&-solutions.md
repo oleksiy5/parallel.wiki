@@ -2,7 +2,7 @@
 
 ### key
 
-`dirty read`, `race conditions`, atomic operations`
+`dirty read`, `race conditions`, `atomic operations`
 
 ### deadlock
 
