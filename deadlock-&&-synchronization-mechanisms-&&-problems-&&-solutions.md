@@ -34,23 +34,23 @@ example: _[2.2-Program_no_nested.cs](https://raw.githubusercontent.com/oleksiy5/
 
 An `atomic operation` refers to an indivisible and uninterruptible action in computer programming. It is an operation that is guaranteed to complete without being interfered with by other operations or threads. In other words, during an atomic operation, no other process or thread can observe an intermediate or incomplete state of the operation.
 
-Atomic operations are crucial in multithreaded and concurrent programming environments, where multiple threads or processes can access shared resources concurrently. C# provide classes and methods (such as the Interlocked class) that encapsulate these low-level atomic operations and make them easier to use. 
+Atomic operations are crucial in multithreaded and concurrent programming environments, where multiple threads or processes can access shared resources concurrently. C# provide classes and methods (such as the 'Interlocked' class) that encapsulate these low-level atomic operations and make them easier to use. 
 
 By using atomic operations, programmers can ensure that critical sections of code are executed without interference from other threads, leading to more predictable and reliable behavior in multithreaded applications.
 
-The Interlocked class provides methods for performing atomic operations on shared variables. Atomic operations are operations that are performed as a single, uninterruptible unit, which helps prevent race conditions and ensures data consistency in multithreaded scenarios.
+The Interlocked class provides methods for performing `atomic operations` on `shared variables`. Atomic operations are operations that are performed as a single, uninterruptible unit, which helps prevent race conditions and ensures data consistency in multithreaded scenarios.
 
 Some commonly used methods from the Interlocked class include:
 
-/1/ Interlocked.Increment: Increments the specified variable and returns the new value.
+/1/ Interlocked.`Increment`: Increments the specified variable and returns the new value.
 
-/2/ Interlocked.Decrement: Decrements the specified variable and returns the new value.
+/2/ Interlocked.`Decrement`: Decrements the specified variable and returns the new value.
 
-/3/ Interlocked.Exchange: Replaces the value of a variable and returns the original value.
+/3/ Interlocked.`Exchange`: Replaces the value of a variable and returns the original value.
 
-/4/ Interlocked.CompareExchange: Compares two values and replaces one if they are equal. It returns the original value.
+/4/ Interlocked.`CompareExchange`: Compares two values and replaces one if they are equal. It returns the original value.
 
-Interlocked class is specifically designed for simple atomic operations (int, long). For more complex synchronization scenarios, you might need to use other synchronization mechanisms like locks, monitors, or the newer async and await patterns depending on your requirements.
+**Interlocked class is specifically designed for simple atomic operations (int, long).** For more complex synchronization scenarios, you might need to use other synchronization mechanisms like `lock`s, `monitors`, or the newer `async` and `await` patterns depending on your requirements.
 
 ...
 
