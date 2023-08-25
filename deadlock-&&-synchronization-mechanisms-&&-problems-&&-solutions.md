@@ -1,5 +1,10 @@
 # deadlock && synchronization mechanisms && problems && solutions
 
+###key
+`dirty read`, `race conditions`, atomic operations`
+
+### deadlock
+
 If a few threads write/read from a single resource, a situation may arise that is commonly referred to as a 'dirty read.' This involves deciding based on outdated values, which can lead to business errors. You need to synchronize threads that concurrently access a variable to solve this issue. The synchronization mechanism is called a 'lock,' where one thread reserves access to the variable while other threads wait. However, this mechanism can potentially generate a problem called a deadlock.
 
 Synch example
