@@ -20,7 +20,7 @@ Asynch example
 
 example: _[1-Program_deadlock.cs](https://raw.githubusercontent.com/oleksiy5/parallel/main/deadlock_and_sln-v2/1-Program_deadlock.cs)_
 
-To prevent deadlocks you can few options like (1) lock order, (2) avoid nested lock, (3) use atomic operations or (4) lock recognise mechanism.
+To prevent deadlocks you can few options like (1) `lock order`, (2) `avoid nested lock`, (3) `use atomic operations` or (4) `lock recognise mechanism`.
 
 ### [lock order]
 
