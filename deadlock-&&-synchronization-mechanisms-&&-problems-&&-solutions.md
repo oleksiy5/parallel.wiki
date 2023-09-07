@@ -58,9 +58,10 @@ _[6-Program_no_atomic.cs](https://raw.githubusercontent.com/oleksiy5/parallel/ma
 
 _[7-Program_ok_atomic.cs](https://raw.githubusercontent.com/oleksiy5/parallel/main/deadlock_and_sln-v2/7-Program_ok_atomic.cs)_
 
-TODO : :: compare speed atomic vs lock
+_[8-Program_perform_lock_vs_atom.cs](https://raw.githubusercontent.com/oleksiy5/parallel/main/deadlock_and_sln-v2/8-Program_perform_lock_vs_atom.cs)_
 
 
+next Mutex, Monitor enrtr itp awiat /async
 ### [lock recognise mechanism]
 
 Option 1 (lock ordering): It is crucial to avoid circular dependencies between resources. By ensuring a consistent order of resource acquisition, we can eliminate the possibility of deadlocks. 
